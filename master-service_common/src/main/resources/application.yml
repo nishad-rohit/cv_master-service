@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: master-service
+  config:
+    import: optional:configserver:http://localhost:8086
+  profiles:
+    active: local
+#  jpa:
+#    show-sql: true
+  cloud:
+    config:
+      profile: local
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
